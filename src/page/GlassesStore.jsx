@@ -78,7 +78,7 @@ export default function GlassesStore() {
           <div className="row justify-content-center">
             {arrGlasses.map((glasses) => (
               <div className="col-md-2 col-4" key={glasses.id}>
-                <img src={glasses.url}alt="..."style={styleImg}onClick={() =>setDataGlasses(glasses)}/>
+                <img src={glasses.url}alt="..."style={styleImg}onClick={(e) =>setDataGlasses(glasses)}/>
               </div>
             ))}
           </div>
